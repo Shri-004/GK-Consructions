@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="sample.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;1,600&family=Noto+Serif:wght@700&family=Overpass:wght@700&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" /> -->
+</head>
+<body>
+    <!-- <div class="hero">
+        <nav>
+            <img class="logoimg" src="logo.png" height="100px">
+            <h2 class="logo">GK Constructions</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div> -->
+    <div class="slider">
+        <nav style="position:absolute;z-index: 1;">
+        <img class="logoimg" src="logo.png" height="100px">
+            <h2 class="logo" style="color:white">GK Constructions</h2>
+            <ul class="main-ul">
+                <li class="main-li"><a href="#">Home</a></li>
+                <li class="main-li" id="projects"><a href="#">Projects</a></li>
+                <div class="project-list">
+                    <div class="project-item" id="ongoing-item">Ongoing</div>
+                    <div class="ongoing">
+                        <ul>
+                            <li>Kelambakkam</li>
+                            <li>Thambaram</li>
+                            <li>Vandalur</li>
+                            <li>Perungalathur</li>
+                        </ul>
+                    </div>
+                    <div class="project-item" id="current-item">Current</div>
+                    <div class="current">
+                        <ul>
+                            <li>Chrompet</li>
+                            <li>Kovalam</li>
+                            <li>Kalmpakkam</li>
+                        </ul>
+                    </div>
+                    <div class="project-item" id="upcomming-item">UpComming</div>
+                    <div class="upcomming">
+                        <ul>
+                            <li>Menampakkam</li>
+                            <li>Mampakkam</li>
+                            <li>Egmore</li>
+                            <li>Thambaram</li>
+                        </ul>
+                    </div>
+                </div>
+                <li class="main-li"><a href="about.html">About us</a></li>
+                <li class="main-li"><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <div class="slide">
+                <!-- <p>Image one</p> -->
+                <img src="navimage1.png" style="filter:brightness(50%)">
+            </div>
+            <div class="slide" >
+                <!-- <p>Image two</p> -->
+                <img src="villa-2-1.png" style="filter:brightness(50%)">
+            </div>
+            <div class="slide">
+                <!-- <p>Image three</p> -->
+                <img src="navimage3.jpg" style="filter:brightness(50%)">
+            </div>
+        </figure>
+    </div>
+    <div class="main-projects">
+        <div class="main-flex">
+            <div id="img-div" style="margin-left:100px;margin-right:100px;background-image:url('villa-3.png');background-size:contain;background-repeat:no-repeat;transition:all 1s ease">
+            </div>
+            <!-- <div class="arrow1"><img src="arrow.png" width="70px"></div> -->
+            <div class="list">
+                <div class="litem" id="litem-1" onmouseover="displayarr(id)" >
+                    <h3>GK</h3>
+                    <h1>Bloom</h1>
+                    <h4>Sholinganallur Junction</h4>
+                </div>
+                <div class="arrow1"><img src="arrow.png" height="70px" width="100px"></div>
+                <div class="litem" id="litem-2" onmouseover="displayarr(id)" >
+                    <h3>GK</h3>
+                    <h1>Trivandrum City</h1>
+                    <h4>ManiVakkam</h4>
+                </div>
+                <div class="arrow2"><img src="arrow.png" height="70px" width="100px"></div>
+                <div class="litem" id="litem-3" onmouseover="displayarr(id)" >
+                    <h3>GK</h3>
+                    <h1>Quadrant</h1>
+                    <h4>Adayar</h4>
+                </div>
+                <div class="arrow3"><img src="arrow.png" height="70px" width="100px"></div>
+                <div class="litem" id="litem-4" onmouseover="displayarr(id)" >
+                    <h3>GK</h3>
+                    <h1>Taus</h1>
+                    <h4>Senji</h4>
+                </div>
+                <div class="arrow4"><img src="arrow.png" height="70px" width="100px"></div>
+                <div class="litem" id="litem-5" onmouseover="displayarr(id)">
+                    <h3>GK</h3>
+                    <h1>Ouranya Bay</h1>
+                    <h4>Pondicherry</h4>
+                </div>
+                <div class="arrow5"><img src="arrow.png" height="70px" width="100px"></div>
+                <div class="litem" id="litem-6" onmouseover="displayarr(id)" >
+                    <h3>GK</h3>
+                    <h1>Vista Heights</h1>
+                    <h4>Chrompet</h4>
+                </div>
+                <div class="arrow6"><img src="arrow.png" height="70px" width="100px"></div>
+            </div>
+        </div>
+    </div>
+    <h1 class="userthink">What users think about GK Constructions</h1>
+    <div class="container1" style="background-color:aliceblue;">
+        <div class="ccontainer">
+            <div class="card">
+                <div class="front" id="front1"></div>
+                <div class="back">
+                    <h1>Back fo the card</h1>
+                    <p>Additional info on the back of the card</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ccontainer">
+            <div class="card">
+                <div class="front" id="front2"></div>
+                <div class="back">
+                    <h1>Back fo the card</h1>
+                    <p>Additional info on the back of the card</p>
+                </div>
+            </div>
+        </div>
+        
+       <div class="ccontainer">
+        <div class="card">
+            <div class="front" id="front3"></div>
+            <div class="back">
+                <h1>Back fo the card</h1>
+                <p>Additional info on the back of the card</p>
+            </div>
+        </div>
+       </div>
+
+    </div>
+    <div class="footer-div">
+        <div class="footer1">
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="dk-footer" class="dk-footer" >
+        <div class="container" >
+            <div class="row" >
+                <div class="col-md-12 col-lg-4" >
+                    <!-- End Footer info -->
+                    <div class="footer-awarad">
+                        <img src="images/icon/best.png" alt="">
+                        <p>Best Design Company 2019</p>
+                    </div>
+                </div>
+                <!-- End Col -->
+                <div class="col-md-12 col-lg-8" >
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="contact-us">
+                                <div class="contact-icon">
+                                    <i class="fa fa-map-o" aria-hidden="true"></i>
+                                </div>
+                                <!-- End contact Icon -->
+                                <div class="contact-info">
+                                    <h3>Jaipur India</h3>
+                                    <p>5353 Road Avenue</p>
+                                </div>
+                                <!-- End Contact Info -->
+                            </div>
+                            <!-- End Contact Us -->
+                        </div>
+                        <!-- End Col -->
+                        <div class="col-md-6">
+                            <div class="contact-us contact-us-last">
+                                <div class="contact-icon">
+                                    <i class="fa fa-volume-control-phone" aria-hidden="true"></i>
+                                </div>
+                                <!-- End contact Icon -->
+                                <div class="contact-info">
+                                    <h3>95 711 9 5353</h3>
+                                    <p>Give us a call</p>
+                                </div>
+                                <!-- End Contact Info -->
+                            </div>
+                            <!-- End Contact Us -->
+                        </div>
+                        <!-- End Col -->
+                    </div>
+                    <!-- End Contact Row -->
+                    <div class="row">
+                        <div class="col-md-12 col-lg-6">
+                            <div class="footer-widget footer-left-widget">
+                                <div class="section-heading">
+                                    <h3>Useful Links</h3>
+                                    <span class="animate-border border-black"></span>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <a href="#">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Services</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Projects</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Our Team</a>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        <a href="#">Contact us</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Blog</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Testimonials</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Faq</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- End Footer Widget -->
+                        </div>
+                        <!-- End col -->
+                        <div class="col-md-12 col-lg-6">
+                            <div class="footer-widget">
+                                <div class="section-heading">
+                                    <h3>Subscribe</h3>
+                                    <span class="animate-border border-black"></span>
+                                </div>
+                                <p><!-- Don’t miss to subscribe to our new feeds, kindly fill the form below. -->
+                                Reference site about Lorem Ipsum, giving information on its origins, as well.</p>
+                                <form action="#">
+                                    <div class="form-row">
+                                        <div class="col dk-footer-form">
+                                            <input type="email" class="form-control" placeholder="Email Address">
+                                            <button type="submit">
+                                                <i class="fa fa-send"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                                <!-- End form -->
+                            </div>
+                            <!-- End footer widget -->
+                        </div>
+                        <!-- End Col -->
+                    </div>
+                    <!-- End Row -->
+                </div>
+                <!-- End Col -->
+            </div>
+            <!-- End Widget Row -->
+        </div>
+        <!-- End Contact Container -->
+
+
+        <div class="copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <span>Copyright © 2019, All Right Reserved Seobin</span>
+                    </div>
+                    <!-- End Col -->
+                    <div class="col-md-6">
+                        <div class="copyright-menu">
+                            <ul>
+                                <li>
+                                    <a href="#">Home</a>
+                                </li>
+                                <li>
+                                    <a href="#">Terms</a>
+                                </li>
+                                <li>
+                                    <a href="#">Privacy Policy</a>
+                                </li>
+                                <li>
+                                    <a href="#">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End col -->
+                </div>
+                <!-- End Row -->
+            </div>
+            <!-- End Copyright Container -->
+        </div>
+        <!-- End Copyright -->
+        <!-- Back to top -->
+        <div id="back-to-top" class="back-to-top">
+            <button class="btn btn-dark" title="Back to Top" style="display: block;">
+                <i class="fa fa-angle-up"></i>
+            </button>
+        </div>
+        <!-- End Back to top -->
+</footer>
+
+
+    <!-- <div class="container"style="height:1220px;width:100%;background-color:blue;"></div> -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script src="sample.js"></script>
+</body>
+</html>

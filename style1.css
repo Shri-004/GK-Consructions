@@ -1,0 +1,246 @@
+*{
+    margin:0;
+    padding:0;
+}
+nav{
+    /* background-color:red; */
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding-top:40px;
+    padding-left:10%;
+    padding-right:10%;
+    /* flex-wrap:nowrap; */
+    /* background-color: red; */
+    /* border:1px solid black; */
+    padding:0px;
+    position:relative;
+    /* background:url("navimage2.png"); */
+    /* background-size:cover; */
+    /* background-repeat: no-repeat; */
+    /* background: linear-gradient(rgba(21, 53, 116),rgba(21, 53, 116, 0.9)); */
+}
+.main-ul{
+    display:flex;
+    flex-wrap:nowrap;
+    position:relative;
+    transform:translateX(300px);
+}
+.main-li{
+    list-style-type:none;
+    /* display:inline-block; */
+    padding:10px 20px;
+}
+.project-list{
+    display:none;
+    position:absolute;
+    left:175px;
+    top:60px;
+    z-index: 1;
+    background-color:#ebd19ae1;
+    /* padding:10px; */
+    border-radius: 4%;
+    cursor:pointer;
+    /* transition:all 500ms ease 500ms; */
+
+}
+
+#projects:hover+ .project-list,.project-list:hover{
+    display:block;
+    /* color:red; */
+}
+.main-ul .project-list .project-item{
+    font-size:20px;
+    border-bottom:1px solid black;
+    padding:6px;
+}
+
+nav ul li a{
+    color:#D3FBD8;
+    text-decoration:none;
+    /* font-weight:bold; */
+    font-size:30px;
+}
+nav ul li a:hover{
+    color:blue;
+    transition:.3s;
+}
+/* nested dropdowns */
+.ongoing,.current,.upcomming{
+    display:none;
+    position:absolute;
+    background-color:#ebd19ae1;
+    transform:translate(125px,-20px);
+    border-radius: 4%;
+    cursor:pointer;
+    /* border:1px solid black; */
+    /* margin-left:-100px; */
+}
+.ongoing>ul,.current>ul,.upcomming>ul{
+    list-style-type: none;
+    text-decoration:none;
+    /* border:1px solid red; */
+}
+.ongoing>ul>li,.current>ul>li,.upcomming>ul>li{
+    font-size:20px;
+    padding:10px;
+    /* border:1px solid black; */
+    margin-left:-32px;
+    border-bottom:1px solid black;
+}
+/* hovering effects */
+#ongoing-item:hover+.ongoing, .ongoing:hover{
+    display:block;
+    /* color:red; */
+}
+#ongoing-item{
+    transition:background-color 500ms ease ;
+}
+#ongoing-item:hover{
+    background-color:#f8d079e1;
+}
+#upcomming-item:hover+.upcomming, .upcomming:hover{
+    display:block;
+}
+#upcomming-item{
+    transition:background-color 500ms ease ;
+}
+#upcomming-item:hover{
+    background-color:#f8d079e1;
+}
+#current-item:hover+.current, .current:hover{
+    display:block;
+}
+#current-item{
+    transition:background-color 500ms ease ;
+}
+#current-item:hover{
+    background-color:#f8d079e1;
+}
+.slider{
+    overflow:hidden;
+    width:100%;
+    height:650px;
+    position:relative;
+    /* border:1px solid red; */
+}
+.slider figure div{
+    float:left;
+    width:20%;
+}
+.slider figure img{
+    width:100%;
+    height:100vh;
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    float:left;
+}
+.slider figure{
+    position:absolute;
+    width:500%;
+    margin:0;
+    animation-name:animate;
+    animation-timing-function: ease-in;
+    /* animation-delay:2s; */
+    animation-iteration-count: infinite;
+    animation-duration: 20s;
+    /* top:20px; */
+    /* animation:animate 20s ease-out infinite; */
+}
+
+p{
+    position:absolute;
+    z-index: 1;
+    color:#fff;
+    font-size:70px;
+    text-align:center;
+    /* padding-top: 250px; */
+    /* background:rgba(0,0,0,0.2); */
+    border:2px solid red;
+    width:100%;
+    height:20px;
+}
+/* @keyframes animate{
+    0%{left:0%;}
+    6%{left:-100%;}
+    12%{left:-100%;}
+    22%{left:-100%;}
+    24%{left:-200%;}
+    34%{left:-200%;}
+    36%{left:-300%;}
+    46%{left:-300%;}
+    48%{left:-400%;}
+    58%{left:-400%;}
+    60%{left:-300%;}
+    70%{left:-300%;}
+    72%{left:-200%;}
+    82%{left:-200%;}
+    84%{left:-100%;}
+    94%{left:-100%;}
+    96%{left:0%;}
+
+
+} */
+@keyframes animate{
+    0%{left:0%;}
+    6%{left:-100%;}
+    12%{left:-100%;}
+    22%{left:-100%;}
+    28%{left:-100%;}
+    34%{left:-200%;}
+    36%{left:-200%;}
+    42%{left:-200%;}
+    48%{left:-200%;}
+    58%{left:-100%;}
+    66%{left:-100%;}
+    70%{left:-100%;}
+    72%{left:-100%;}
+    82%{left:0%;}
+    84%{left:0%;}
+    94%{left:0%;}
+    96%{left:0%;}
+    100%{left:0%}
+}
+
+/* part2 */
+
+.main-flex{
+    border:2px solid black;
+    padding-top:30px;
+     display:grid;
+     grid-template-columns: 50% 10% 40%;
+     background: linear-gradient(rgba(18,50,113,0.9),rgba(18,50,113,0.4));
+     /* flex-wrap:wrap; */
+}
+.main-flex>.img-div{
+    
+    /* border:2px solid green;
+    margin-left:30px;
+    /* background:url("villa-2.png"); */
+    /* background-size:cover;
+    height:600px; */
+    /* margin-left:30px; */
+}
+.main-flex>.arrow{
+    border:1px solid red;
+    display:grid;
+    grid-template-rows: auto auto auto auto auto;
+    visibility: hidden;
+    /* opacity:0; */
+    /* height:50px; */
+}
+.arrow > img{
+    margin-top:40px;
+}
+.main-flex>.list{
+    border:2px solid blue;
+    padding-left:100px;
+}
+.main-flex>.list>.litem{
+    opacity:0.8;
+}
+.main-flex>.list>.litem:hover{
+    opacity:1;
+    /* color:red; */
+}

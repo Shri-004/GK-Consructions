@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="style1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;1,600&family=Noto+Serif:wght@700&family=Overpass:wght@700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div class="hero">
+        <nav>
+            <img class="logoimg" src="logo.png" height="100px">
+            <h2 class="logo">GK Constructions</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div> -->
+    <div class="slider">
+        <nav style="position:absolute;z-index: 1;">
+        <img class="logoimg" src="logo.png" height="100px">
+            <h2 class="logo" style="color:white">GK Constructions</h2>
+            <ul class="main-ul">
+                <li class="main-li"><a href="#">Home</a></li>
+                <li class="main-li" id="projects"><a href="#">Projects</a></li>
+                <div class="project-list">
+                    <div class="project-item" id="ongoing-item">Ongoing</div>
+                    <div class="ongoing">
+                        <ul>
+                            <li>Kelambakkam</li>
+                            <li>Thambaram</li>
+                            <li>Vandalur</li>
+                            <li>Perungalathur</li>
+                        </ul>
+                    </div>
+                    <div class="project-item" id="current-item">Current</div>
+                    <div class="current">
+                        <ul>
+                            <li>Chrompet</li>
+                            <li>Kovalam</li>
+                            <li>Kalmpakkam</li>
+                        </ul>
+                    </div>
+                    <div class="project-item" id="upcomming-item">UpComming</div>
+                    <div class="upcomming">
+                        <ul>
+                            <li>Menampakkam</li>
+                            <li>Mampakkam</li>
+                            <li>Egmore</li>
+                            <li>Thambaram</li>
+                        </ul>
+                    </div>
+                </div>
+                <li class="main-li"><a href="#">Service</a></li>
+                <li class="main-li"><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <div class="slide">
+                <!-- <p>Image one</p> -->
+                <img src="navimage1.png" style="filter:brightness(50%)">
+            </div>
+            <div class="slide" >
+                <!-- <p>Image two</p> -->
+                <img src="navimage2.png" style="filter:brightness(50%)">
+            </div>
+            <div class="slide">
+                <!-- <p>Image three</p> -->
+                <img src="navimage3.jpg" style="filter:brightness(50%)">
+            </div>
+        </figure>
+    </div>
+    <div class="main-projects">
+        <div class="main-flex">
+            <div id="img-div" style="border:2px solid red;margin-left:30px">
+            </div>
+            <div class="arrow">
+                <img src="arrow.png" id="arrow-1" width="70px">
+                <img src="arrow.png" id="arrow-2" width="70px">
+                <img src="arrow.png" id="arrow-3" width="70px">
+                <img src="arrow.png" id="arrow-4" width="70px">
+                <img src="arrow.png" id="arrow-5" width="70px">
+                <img src="arrow.png" id="arrow-6" width="70px">
+            </div>
+            <!-- <div class="arrow"><img src="arrow.png" width="70px"></div> -->
+            <div class="list">
+                <div class="litem" id="litem-1" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Bloom</h1>
+                    <h4>Sholinganallur Junction</h4>
+                </div>
+                <div class="litem" id="litem-2" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Trivandrum City</h1>
+                    <h4>ManiVakkam</h4>
+                </div>
+                <div class="litem" id="litem-3" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Quadrant</h1>
+                    <h4>Adayar</h4>
+                </div>
+                <div class="litem" id="litem-4" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Taus</h1>
+                    <h4>Senji</h4>
+                </div>
+                <div class="litem" id="litem-5" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Ouranya Bay</h1>
+                    <h4>Pondicherry</h4>
+                </div>
+                <div class="litem" id="litem-6" onmouseover="displayarr(id)" onmouseout="hidearr(id)">
+                    <h3>GK</h3>
+                    <h1>Vista Heights</h1>
+                    <h4>Chrompet</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script src="action.js"></script>
+</body>
+</html>
